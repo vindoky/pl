@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '18 0,12 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/scraper.yml
 
 # Prevent a manual run and a scheduled run (or two schedules) from overlapping.
 # Overlapping runs would read/write the same tracker and could double-post.
@@ -39,7 +43,12 @@ jobs:
           WP_APP_PASSWORD:  ${{ secrets.WP_APP_PASSWORD }}
           WP_BASE_URL:      ${{ secrets.WP_BASE_URL }}
           INTERNAL_BOT_KEY: ${{ secrets.INTERNAL_BOT_KEY }}
-        run: python pl.py
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python -c "import pl; pl.SEARCH_KEYWORDS=[]; pl.EMPLOYER_FEEDS=('SGS',); pl.craw()"
+          else
+            python pl.py
+          fi
 
       # -- Commit the updated tracker back into the repo --------------------
       # This is what makes dedup work across runs: processed_jobs.csv is checked
