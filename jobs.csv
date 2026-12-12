@@ -78,3 +78,105 @@ Benefits platform.
 Join Us:
 At SGS we believe in innovation, collaboration, and continuous improvement. We offer a supportive and inclusive work environment that encourages professional growth and personal development.",https://jobs.smartrecruiters.com/SGS/744000166643430-global-technical-reviewer-mdsap?oga=true,,SGS,,Medical Device,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
 At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.",https://jobs.smartrecruiters.com/SGS/744000166643430-global-technical-reviewer-mdsap,,
+Senior Enterprise Mobility Specialist,Full-time,"Required Qualifications:
+5+ years of experience in enterprise mobility, endpoint management, cloud application administration, or a related discipline in a global or large-scale IT environment.
+Strong hands-on experience with MDM/UEM platforms such as Microsoft Intune, SOTI MobiControl, or comparable technologies.
+Experience designing, configuring, administering, and troubleshooting cloud/SaaS applications, including roles, permissions, workflows, integrations, and platform settings.
+Strong Apple iOS/iPadOS and Android Enterprise experience, including OS testing, patch certification, device configuration, lifecycle management, and mobile security/compliance.
+Strong understanding of TCP/IP, DNS, DHCP, VPN, ACLs, firewalls, enterprise Wi-Fi, network segmentation, and layered security architectures.
+Understanding of Microsoft Entra ID, SSO, MFA, Conditional Access, certificates/PKI, and RBAC.
+Ability to analyze complex problems, identify root causes, develop solutions, and create technical designs, implementation plans, test plans, and documentation.
+Excellent written and verbal English communication; able to explain complex topics to technical and non-technical stakeholders.
+Ability to work independently and collaboratively across globally distributed, cross-functional teams.
+Preferred Qualifications:
+Experience integrating SaaS/cloud platforms through REST APIs, web services, webhooks, Microsoft Graph API, or enterprise connectors.
+Knowledge of cloud identity, Conditional Access, PKI/certificate management, and device compliance frameworks.
+Experience with mobile application management, enterprise application deployment, kiosk/dedicated-device configurations, and enterprise Wi-Fi deployment.
+Familiarity with ITIL/ITSM practices and ServiceNow for Incident, Problem, Change, and Configuration Management; ITIL certification is an advantage.
+Experience with Microsoft SQL Server databases/tables, Agile/Scrum delivery, or project management frameworks.
+Experience supporting manufacturing, logistics, warehouse, or ruggedized-device environments.
+Relevant credentials such as Microsoft Certified: Endpoint Administrator Associate, Microsoft Azure certifications, SOTI Administrator, or comparable mobility/cloud certifications.
+Nice to have:
+Practical knowledge of AI and Large Language Model (LLM) tools for analysis, troubleshooting, documentation, knowledge management, or productivity.
+Nice to have:
+Basic to intermediate scripting and automation using PowerShell, Python, JavaScript, REST APIs, or similar technologies.
+Key Competencies:
+Solution architecture and engineering; deep troubleshooting across mobility, cloud, identity, security, and networking.
+Cloud application administration; security and automation mindset; ownership from design through transition to operations.
+Clear communication, global collaboration, stakeholder management, and continuous learning.",Associate,"Łódź, województwo łódzkie, Poland",Information Technology,2026-12-11,,"Join a global team responsible for the end-to-end lifecycle of managed smartphones, tablets, wearables, AR/VR devices, and rugged handheld/barcode scanners (including Zebra and Honeywell). This senior Design/Build role engineers, configures, integrates, tests, secures, and continuously improves global enterprise mobility solutions using Microsoft Intune, SOTI MobiControl, cloud/SaaS applications, and supporting technologies.
+The role translates business and security requirements into scalable designs, validates operating systems and device updates, and integrates devices securely into the enterprise environment. Experience administering and configuring cloud/SaaS applications is required. Familiarity with ServiceNow for ITSM processes is preferred.
+Job Description:
+Own global design, development, configuration, and continuous improvement of enterprise smart mobile device management solutions.
+Design solutions for managed smartphones, tablets, rugged scanners, AR/VR headsets, wearables, shared devices, dedicated devices, and kiosks.
+Lead or support complex technical and security topics, architecture reviews, proofs of concept, certification, and production readiness.
+Translate requirements into scalable technical designs and support projects such as new capabilities, migrations, mergers & acquisitions, and carve-outs.
+Collaborate with Product Service Managers (PSM), Security, Network, Cloud, Architecture, Manufacturing, Logistics, vendors, and Run/Ops teams.
+Key Responsibilities:
+Platform Engineering & Device Management
+Design, configure, administer, and optimize Microsoft Intune and SOTI MobiControl for large-scale global deployments.
+Build enrollment and provisioning methods, configuration profiles, compliance policies, application deployments, and security configurations.
+Certify and test iOS/iPadOS, Android Enterprise, OEM patches, firmware, devices, applications, and platform updates before rollout.
+Troubleshoot complex platform, device, configuration, and integration issues requiring Design/Build expertise; drive sustainable resolution with vendors and IT teams.
+Partner with the PSM to convert roadmaps and business requirements into platform capabilities and enhancements.
+Cloud Application Administration & Configuration:
+Administer and configure cloud/SaaS applications supporting enterprise mobility and related IT services.
+Configure settings, roles, permissions, workflows, integrations, notifications, and role-based access control (RBAC).
+Integrate cloud applications with enterprise systems using APIs, web services, connectors, and identity platforms.
+Support upgrades, release testing, configuration validation, change implementation, and troubleshooting of authentication, authorization, and integrations.
+Maintain global configuration standards and technical documentation.
+Solution, Security & Lifecycle Management:
+Design secure, scalable, supportable solutions aligned with architecture, governance, and regulatory requirements.
+Define technical requirements, acceptance criteria, test plans, rollout/rollback plans, and transition-to-operations activities.
+Design secure integration across network zones, ACLs, firewalls, proxies, VPNs, and enterprise Wi-Fi.
+Troubleshoot Wi-Fi authentication, certificate, identity, and network-access issues; support PKI and certificate lifecycle management.
+Implement encryption, authentication, Conditional Access, compliance, zero-trust, and least-privilege principles with cybersecurity teams.
+Service Ownership & ITSM:
+Provide Level 3 Design/Build support for incidents that Level 2 cannot resolve and that require advanced engineering, vendor engagement, or solution changes.
+Lead technical investigation and root cause analysis for recurring or high-impact issues and participate in Problem Management.
+Assess, test, document, and implement technical changes through the established Change Management process.
+Maintain configuration and service-lifecycle documentation; use ServiceNow for Incident, Problem, Change, and Configuration Management as required.
+Produce SOPs, architecture diagrams, design documents, and knowledge articles; transfer new or enhanced solutions to Run/Ops.
+
+Required Qualifications:
+5+ years of experience in enterprise mobility, endpoint management, cloud application administration, or a related discipline in a global or large-scale IT environment.
+Strong hands-on experience with MDM/UEM platforms such as Microsoft Intune, SOTI MobiControl, or comparable technologies.
+Experience designing, configuring, administering, and troubleshooting cloud/SaaS applications, including roles, permissions, workflows, integrations, and platform settings.
+Strong Apple iOS/iPadOS and Android Enterprise experience, including OS testing, patch certification, device configuration, lifecycle management, and mobile security/compliance.
+Strong understanding of TCP/IP, DNS, DHCP, VPN, ACLs, firewalls, enterprise Wi-Fi, network segmentation, and layered security architectures.
+Understanding of Microsoft Entra ID, SSO, MFA, Conditional Access, certificates/PKI, and RBAC.
+Ability to analyze complex problems, identify root causes, develop solutions, and create technical designs, implementation plans, test plans, and documentation.
+Excellent written and verbal English communication; able to explain complex topics to technical and non-technical stakeholders.
+Ability to work independently and collaboratively across globally distributed, cross-functional teams.
+Preferred Qualifications:
+Experience integrating SaaS/cloud platforms through REST APIs, web services, webhooks, Microsoft Graph API, or enterprise connectors.
+Knowledge of cloud identity, Conditional Access, PKI/certificate management, and device compliance frameworks.
+Experience with mobile application management, enterprise application deployment, kiosk/dedicated-device configurations, and enterprise Wi-Fi deployment.
+Familiarity with ITIL/ITSM practices and ServiceNow for Incident, Problem, Change, and Configuration Management; ITIL certification is an advantage.
+Experience with Microsoft SQL Server databases/tables, Agile/Scrum delivery, or project management frameworks.
+Experience supporting manufacturing, logistics, warehouse, or ruggedized-device environments.
+Relevant credentials such as Microsoft Certified: Endpoint Administrator Associate, Microsoft Azure certifications, SOTI Administrator, or comparable mobility/cloud certifications.
+Nice to have:
+Practical knowledge of AI and Large Language Model (LLM) tools for analysis, troubleshooting, documentation, knowledge management, or productivity.
+Nice to have:
+Basic to intermediate scripting and automation using PowerShell, Python, JavaScript, REST APIs, or similar technologies.
+Key Competencies:
+Solution architecture and engineering; deep troubleshooting across mobility, cloud, identity, security, and networking.
+Cloud application administration; security and automation mindset; ownership from design through transition to operations.
+Clear communication, global collaboration, stakeholder management, and continuous learning.
+
+Work LikeABosch:
+Employment Contract
+Competitive salary + annual bonus
+Hybrid work with flexible working hours
+Referral Bonus Program
+Copyright costs for IT employees
+Grow LikeABosch:
+Complex environment of working, professional support and possibility to share knowledge and best practices
+Ongoing development opportunities in a multinational environment
+Broad access to professional trainings (incl. language courses), conferences and webinars
+Live LikeABosch:
+Private medical care and life insurance
+Cafeteria System with multiple benefits (incl. MultiSport, shopping vouchers, cinema tickets, etc.)
+Prepaid Lunch Card
+Number of benefits for families (for instance summer camps for kids)
+Non-working day on the 31st of December",https://jobs.smartrecruiters.com/BoschGroup/744000166613849-senior-enterprise-mobility-specialist?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!",https://jobs.smartrecruiters.com/BoschGroup/744000166613849-senior-enterprise-mobility-specialist,,
