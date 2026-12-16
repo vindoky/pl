@@ -1,82 +1,59 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-Asystent Laboratoryjny / Laborant (M/K),Full-time,"Wymagane:
-wykształcenie wyższe lub średnie chemiczne bądź pokrewne
-minimum podstawowa znajomość języka angielskiego
-sumienność i dokładność w wykonywaniu obowiązków
-umiejętność pracy w zespole, komunikatywność
-Mile widziane:
-doświadczenie w pracy na stanowisku laboranta
-znajomość systemu DPL będzie dodatkowym atutem
-Oferujemy:
-współpracę na podstawie
-umowy zlecenie
-możliwość przyuczenia do pracy na stanowisku laboranta
-- wymagana podstawowa wiedza chemiczna
-szkolenia i możliwość podnoszenia kwalifikacji zawodowych
-bezpłatny parking, program poleceń pracowniczych.",Entry Level,"Łąka, Województwo Śląskie, Poland",Research,2026-12-15,,"mielenie próbek roślinnych do badań
-ekstrakcja próbek
-mycie szkła laboratoryjnego
-przygotowywanie dokumentacji z przeprowadzonych procesów oraz dbanie o prawidłowy obieg dokumentów
-odbieranie paczek od dostawców/kurierów
-dbanie o porządek i dokumentację w zamrażarkach oraz pomieszczeniach chłodniczych
-dbanie o wyposażenie i czystość na stanowisku pracy
-współpraca z analitykami i Kierownikami Badań, cenimy sobie komunikację i sprawne wykonywanie zadań
+Public Cloud Data Engineer (f/m),Full-time,"Required Qualifications
+Bachelor’s or Master’s degree in IT, Computer Science, or a related quantitative field.
+Primary Tech Stack:
+Expert-level proficiency in
+Databricks, Azure, GCP, AWS, Python,
+and
+SQL
+.
+Solid practical experience managing data models, data lakes/warehouses, and ensuring cloud security.
+Familiarity with leveraging GenAI and tools like
+Genie
+to enhance development.
+Fluent English, with a strong analytical mindset to clearly translate raw data into business value.
+Additional skills that will make you successful in the role
+Strong team collaboration and communication skills.
+Independent and solution-oriented working style.
+Ability to work in cross-functional and international teams.
+High level of ownership and accountability.
+Continuous learning mindset and passion for technology.",Associate,"Łódź, województwo łódzkie, Poland",Information Technology,2026-12-16,,"As a Cloud Data Engineer, you will build and maintain robust data platforms centered on Databricks, Azure, GCP, and AWS. As AI-assisted development (""vibe coding"") streamlines routine programming, a deep understanding of the business and the meaning behind the data is essential. You will combine your core Python and SQL expertise with emerging GenAI technologies (like Genie) to solve complex challenges and deliver actionable business insights.
+Key Responsibilities:
+Design and optimize enterprise-grade data platforms, prioritizing architecture across
+Databricks, Azure, GCP,
+and
+AWS
+.
+Develop and manage complex ETL/ELT pipelines and data integrations using advanced
+Python
+and
+SQL
+.
+Serve as the primary technical contact for critical security, financial, and compliance data.
+Oversee end-to-end data modeling, BI reporting, and data quality across multi-cloud environments.
+Actively integrate
+GenAI
+capabilities into data workflows to accelerate engineering tasks.
 
-Wymagane:
-wykształcenie wyższe lub średnie chemiczne bądź pokrewne
-minimum podstawowa znajomość języka angielskiego
-sumienność i dokładność w wykonywaniu obowiązków
-umiejętność pracy w zespole, komunikatywność
-Mile widziane:
-doświadczenie w pracy na stanowisku laboranta
-znajomość systemu DPL będzie dodatkowym atutem
-Oferujemy:
-współpracę na podstawie
-umowy zlecenie
-możliwość przyuczenia do pracy na stanowisku laboranta
-- wymagana podstawowa wiedza chemiczna
-szkolenia i możliwość podnoszenia kwalifikacji zawodowych
-bezpłatny parking, program poleceń pracowniczych.
-
-Działając na podstawie art. 24 ust. 1 ustawy z dnia 14 czerwca 2024 r. o ochronie sygnalistów (Dz. U. z 2024 r. poz. 928) informujemy, że w SGS Polska Sp. z o.o. oraz w SGS Global Business Services Europe Sp. z o.o. obowiązuje Procedura zgłoszeń wewnętrznych.
-Procedura zgłoszeń wewnętrznych jest dostępna na stronie internetowej pod poniższym linkiem:
-Procedura zgłoszeń wewnętrznych | SGS Poland",https://jobs.smartrecruiters.com/SGS/744000167214894-asystent-laboratoryjny-laborant-m-k-?oga=true,,SGS,,Chemicals,,,,,"SGS jest światowym liderem w dziedzinie badań, inspekcji i certyfikacji. Działamy w sieci ponad 2500 laboratoriów i biur w 115 krajach, wspieranych przez zespół ponad 100 000 oddanych swojej pracy profesjonalistów. Posiadamy ponad 145 lat doświadczenia w dostarczaniu doskonałych usług – łączymy dokładność i precyzję, które charakteryzują szwajcarskie firmy, by pomagać organizacjom w osiąganiu najwyższych standardów jakości, zgodności i zrównoważonego rozwoju.
-Nasze hasło –
-when you need to be sure
-– to obietnica podkreślająca nasze przywiązanie do zaufania, rzetelności i niezawodności, które umożliwiają firmom rozwijanie się z pewnością siebie. Z dumą dostarczamy nasze eksperckie usługi jako SGS, wspomagani przez inne nasze zaufane i ściśle wyspecjalizowane marki, takie jak Applied Technical Services, Brightsight, Bluesign oraz Nutrasource.
-SGS jest firmą notowaną na Szwajcarskiej Giełdzie Papierów Wartościowych oznaczoną symbolem SGSN (ISIN CH1256740924, Reuters SGSN.S, Bloomberg SGSN SW).",https://jobs.smartrecruiters.com/SGS/744000167214894-asystent-laboratoryjny-laborant-m-k-,,
-IT Device Certification Specialist,Full-time,"Profile:
-Solid professional experience (typically 5+ years) in client hardware engineering/testing, 3rd-level Windows support, or enterprise workplace IT infrastructure;
-Deep technical expertise in PC client hardware architecture and Windows operating systems;
-Proven hands-on experience with hardware performance analysis, diagnostic tools, and benchmarking suites;
-Working knowledge of Microsoft SCCM / Intune for software deployment, foundational PowerShell scripting skills (for operational automation rather than software development), and familiarity with ITIL / ServiceNow incident and release management processes;
-Analytical, systematic problem-solving mindset paired with strong self-organization and time management;
-Strong communication, advisory, and teamwork skills to collaborate effectively in distributed, multicultural teams;
-Fluent command of English (written and spoken).
-Nice to have:
-Familiarity with hardware lab logistics and inventory processes (goods receipt/issue, shipping, and material management);
-Basic command of German;
-Relevant electrical safety qualification or readiness to complete internal lab safety certification.",Associate,"Łódź, województwo łódzkie, Poland",Consulting,2026-12-15,,"Join our global Workplace IT organization as a key technical expert ensuring the quality, stability, and performance of client hardware across the Bosch Group. Combining hands-on validation in our hardware lab with 3rd-level system analysis and global peer collaboration, you will directly shape a reliable workplace landscape for thousands of users worldwide.
-Tasks:
-Drive end-to-end certification and hardware quality assurance for Windows-based client devices—conducting performance benchmarks, historical comparisons, and formal validation sign-offs both in our on-site hardware lab and remotely;
-Analyze and resolve complex system malfunctions within 3rd-level support, ensuring high stability, reliability, and performance across managed client hardware platforms;
-Advise business and IT departments on client hardware standards and workplace strategies, while applying ITIL practices (ServiceNow) and Release Management processes for incident resolution and knowledge management;
-Support software deployment and testing workflows using Microsoft SCCM / Intune and build basic PowerShell scripts to automate routine testing and validation tasks;
-Coordinate lab hardware logistics—including device receipt, shipping, and inventory tracking—and actively contribute to global technical communities and peer discussions;
-Work regularly on-site (multiple days per week) to manage test devices and maintain the physical hardware lab environment.
-
-Profile:
-Solid professional experience (typically 5+ years) in client hardware engineering/testing, 3rd-level Windows support, or enterprise workplace IT infrastructure;
-Deep technical expertise in PC client hardware architecture and Windows operating systems;
-Proven hands-on experience with hardware performance analysis, diagnostic tools, and benchmarking suites;
-Working knowledge of Microsoft SCCM / Intune for software deployment, foundational PowerShell scripting skills (for operational automation rather than software development), and familiarity with ITIL / ServiceNow incident and release management processes;
-Analytical, systematic problem-solving mindset paired with strong self-organization and time management;
-Strong communication, advisory, and teamwork skills to collaborate effectively in distributed, multicultural teams;
-Fluent command of English (written and spoken).
-Nice to have:
-Familiarity with hardware lab logistics and inventory processes (goods receipt/issue, shipping, and material management);
-Basic command of German;
-Relevant electrical safety qualification or readiness to complete internal lab safety certification.
+Required Qualifications
+Bachelor’s or Master’s degree in IT, Computer Science, or a related quantitative field.
+Primary Tech Stack:
+Expert-level proficiency in
+Databricks, Azure, GCP, AWS, Python,
+and
+SQL
+.
+Solid practical experience managing data models, data lakes/warehouses, and ensuring cloud security.
+Familiarity with leveraging GenAI and tools like
+Genie
+to enhance development.
+Fluent English, with a strong analytical mindset to clearly translate raw data into business value.
+Additional skills that will make you successful in the role
+Strong team collaboration and communication skills.
+Independent and solution-oriented working style.
+Ability to work in cross-functional and international teams.
+High level of ownership and accountability.
+Continuous learning mindset and passion for technology.
 
 Bosch’s culture of innovation and digital transformation offers you a fantastic platform to grow your skills and enhance your network. We are dedicated to building a warm, open, transparent, and inclusive work environment for all.
 Work LikeABosch:
@@ -84,6 +61,7 @@ Employment Contract
 Competitive salary + annual bonus
 Hybrid work with flexible working hours
 Referral Bonus Program
+Copyright costs for IT employees
 Grow LikeABosch:
 Complex environment of working, professional support and possibility to share knowledge and best practices
 Ongoing development opportunities in a multinational environment
@@ -93,56 +71,4 @@ Private medical care and life insurance
 Cafeteria System with multiple benefits (incl. MultiSport, shopping vouchers, cinema tickets, etc.)
 Prepaid Lunch Card
 Number of benefits for families (for instance summer camps for kids)
-Non-working day on the 31st of December",https://jobs.smartrecruiters.com/BoschGroup/744000167239571-it-device-certification-specialist?oga=true,,Bosch Group,,Information Technology And Services,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!",https://jobs.smartrecruiters.com/BoschGroup/744000167239571-it-device-certification-specialist,,
-Data Engineer – Cybersecurity & AI (F/M),Full-time,"Proven professional experience in Data Engineering, combining strong hands-on development skills with the ability to design end-to-end data architectures, define data models, and make pragmatic technology choices;
-Strong programming skills in Python paired with advanced SQL expertise—including stored procedures, query optimization, and practical experience with MS SQL;
-Hands-on experience designing, building, and optimizing ETL/ELT workflows, automated data pipelines, and system integrations (including REST APIs) across complex datasets and multiple sources;
-Solid working knowledge of diverse data storage ecosystems—spanning relational and non-relational (NoSQL) databases, data warehouses, and cloud data platforms;
-Practical experience using AI coding assistants and/or AI agents in software development, along with a good understanding of AI use cases in data analytics and automation;
-Foundational understanding of cybersecurity concepts and security-related data, backed by strong curiosity to deepen expertise in this domain;
-Analytical, business- and process-oriented mindset—able to see the bigger picture, understand operational workflows, and take end-to-end ownership from concept to execution;
-Fluent command of English (written and spoken).
-Nice to have:
-Practical familiarity with modern data paradigms such as Medallion Architecture and Data Lakehouse, including evaluating their fit for specific business and security use cases;
-Prior experience working with security telemetry, log pipelines, or enterprise cybersecurity platforms.",Mid-Senior Level,"Warszawa, Województwo mazowieckie, Poland",Information Technology,2026-12-15,,"Join our global Cybersecurity organization and shape the data foundation behind security operations and intelligent automation across the Bosch Group. Combining end-to-end data architecture with hands-on pipeline engineering and modern AI tooling, you will turn complex multi-source data into reliable, actionable insights.
-Tasks:
-Design, build, and continuously modernize scalable data architectures, database structures, and data processing solutions with a strong focus on reliability, efficiency, and maintainability;
-Develop and optimize end-to-end data integration workflows, including ETL/ELT pipelines, database procedures, and automated data streams across diverse enterprise systems;
-Build and maintain data analytics and enrichment capabilities that elevate data quality, enable cross-source aggregation, and power global cybersecurity processes and use cases;
-Identify and implement practical AI opportunities across data analysis, data processing, and operational automation;
-Integrate AI coding assistants and AI agents into everyday software engineering workflows across the SDLC—supporting development, refactoring, automated testing, and documentation;
-Co-shape the evolution of our data engineering stack, storage technologies, and architectural standards, promoting reusable and scalable patterns across the team.
-
-Proven professional experience in Data Engineering, combining strong hands-on development skills with the ability to design end-to-end data architectures, define data models, and make pragmatic technology choices;
-Strong programming skills in Python paired with advanced SQL expertise—including stored procedures, query optimization, and practical experience with MS SQL;
-Hands-on experience designing, building, and optimizing ETL/ELT workflows, automated data pipelines, and system integrations (including REST APIs) across complex datasets and multiple sources;
-Solid working knowledge of diverse data storage ecosystems—spanning relational and non-relational (NoSQL) databases, data warehouses, and cloud data platforms;
-Practical experience using AI coding assistants and/or AI agents in software development, along with a good understanding of AI use cases in data analytics and automation;
-Foundational understanding of cybersecurity concepts and security-related data, backed by strong curiosity to deepen expertise in this domain;
-Analytical, business- and process-oriented mindset—able to see the bigger picture, understand operational workflows, and take end-to-end ownership from concept to execution;
-Fluent command of English (written and spoken).
-Nice to have:
-Practical familiarity with modern data paradigms such as Medallion Architecture and Data Lakehouse, including evaluating their fit for specific business and security use cases;
-Prior experience working with security telemetry, log pipelines, or enterprise cybersecurity platforms.
-
-Benefits:
-We would like to offer you a number of amenities for you and your loved ones.
-Work:
-Contract of employment and a competitive salary (together with an annual bonus);
-Flexible working hours alongside a hybrid work model;
-Referral Bonus Program;
-Canteen in the office with co-financed lunches.
-Grow:
-Complex working environment, professional support, and the opportunity to share knowledge and best practices;
-Ongoing development opportunities in a multinational environment;
-Broad access to professional trainings, conferences, and webinars;
-Language courses.
-Live:
-Private medical care and life insurance;
-MultiSport card and sports teams;
-A range of benefits for families (for instance, summer camps for kids);
-Additional non-working day on December 31st;
-Discounts on Bosch products.",https://jobs.smartrecruiters.com/BoschGroup/744000167239746-data-engineer-cybersecurity-ai-f-m-?oga=true,,Bosch Group,,Information Technology And Services,,,,,"Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000167239746-data-engineer-cybersecurity-ai-f-m-,,
-"Hotel Cleanliness Expert - Hotel Bristol, a Luxury Collection Hotel, Warsaw",Full-time,Bachelor's Degree,No Experience Required,Warszawa,Hospitality,2026-09-09,2027-03-16,"Additional Information Service charge, Medical Care at Lux Med, Meals in the Staff Canteen, Corporate Discounts with Marriott International, Transportation Subsidy, Multisport Card, Complimentary Uniform Laundry Service Job Number 26162464 Job Category Housekeeping & Laundry Location Krakowskie Przedmiescie 42/44, Warsaw 00-325, Poland VIEW ON MAPSchedule Full Time Located Remotely? NPosition Type Non-Management Hotel Cleanliness Expert Hotel Bristol, a Luxury Collection Hotel, Warsaw At The Luxury Collection, we believe the most unforgettable journeys begin with people who are curious about the world and passionate about sharing its stories. Here, individuality is valued, curiosity is encouraged, and every associate can broaden their perspective while creating moments that stay with our guests long after they depart. Join a team where your own journey can be as enriching as the experiences you create, surrounded by remarkable places, inspiring people, and opportunities to shape a truly extraordinary career. As part of the Marriott International family, The Luxury Collection offers more than a job. It is an opportunity to be where you can do your best work, begin your purpose, belong to an amazing global team, and become the best version of you. Position Summary The Hotel Cleanliness Expert is responsible for maintaining the cleanliness, hygiene, and presentation of guest rooms, bathrooms, hotel corridors, and public areas in accordance with the hotel's established standards. This role contributes to creating a comfortable, welcoming, and hygienic environment for guests through careful attention to detail and consistent housekeeping practices. What You’ll Do Clean and maintain guest rooms according to the hotel's cleanliness and hygiene standards. Clean and sanitise guest bathrooms to ensure a hygienic and comfortable environment. Maintain cleanliness and presentation standards throughout hotel corridors. Clean and maintain public areas in accordance with established hotel procedures. Follow housekeeping procedures and hygiene standards when completing assigned cleaning duties. Organise daily cleaning responsibilities effectively to ensure tasks are completed efficiently. Maintain high standards of cleanliness and attention to detail throughout assigned areas. Collaborate with housekeeping colleagues to support a clean and welcoming hotel environment. What You’ll Bring Previous experience in housekeeping, cleaning, or a related role is advantageous but not essential. Strong organisational skills and the ability to manage daily responsibilities independently. Conscientious, honest, and reliable approach to work. Excellent attention to detail and commitment to cleanliness standards. Professional manner, positive attitude, and strong interpersonal skills. Ability to work effectively as part of a team. Communicative proficiency in both Polish and English. Must have the legal right to work in Poland. Our Benefits At Marriott, we put people first — it’s one of our distinctive core values. Through Explore by Marriott Bonvoy™, our associates have access to special room rates, discounts on food and beverage, experiences, and more across Marriott’s portfolio of 30+ hotel brands and 9, 500+ properties worldwide. Associates receive paid leave to use for vacations, sick time, holidays and more. Through our global Take Care platform, associates have access to locally driven wellbeing activities and resources designed to meet people where they are. Depending on the property and role, additional local benefits may also be available. Our award-winning culture Marriott International is consistently recognized as an employer of choice globally by FORTUNE magazine, Diversity Inc and Great Places to Work Institute, among others. Visit life. marriott. com to learn more about our workplace culture and career opportunities. LEGAL DISCLAIMERAt Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law. The Luxury Collection Hotels & Resorts, with over 120 properties in more than 35 countries, offers the promise of authentic experiences that evoke lasting, treasured memories. Our more than 100 years of experience, beginning in 1906 under the Italian CIGA brand – a collection of Europe's most celebrated and iconic properties – serves as a solid foundation as we continuously evolve to exceed the desires of the luxury traveler. From legendary palaces and remote retreats to timeless modern classics, each luxury hotel and resort is a unique and cherished expression of its locale – a portal to the destination’s cultural charms and treasures. If you are someone with an appreciation for evocative storytelling, a keen interest and passion for this destination's heritage, and a desire to deliver genuine, personalized, and anticipatory hospitality, then we invite you on our journey. In joining The Luxury Collection, you join a portfolio of brands with Marriott International. Bewhere you can do your best work, beginyour purpose, belongto an amazing global team, andbecomethe best version of you.",http://theluxurycollection.com/careers,https://www.linkedin.com/company/the-luxury-collection-ltd,The Luxury Collection,https://dokumfe7mps0i.cloudfront.net/oms/7527/image/2025/9/76TEW_logo/logo.svg,Hospitality,,Public Company,http://theluxurycollection.com,"Bethesda, Maryland",The Luxury Collection offers a gateway to the world’s most exciting and desirable destinations – each inspiring a thousand stories tied to the transformative experiences that make each locale unforgettable. Explore more than 130 unique hotels in The Luxury Collection in over 40 countries.,https://pl.linkedin.com/jobs/view/hotel-cleanliness-expert-hotel-bristol-a-luxury-collection-hotel-warsaw-at-the-luxury-collection-4501290491,2027-03-16,"7500,00 zł
- -
- 8000,00 zł"
+Non-working day on the 31st of December",https://jobs.smartrecruiters.com/BoschGroup/744000167412474-public-cloud-data-engineer-f-m-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!",https://jobs.smartrecruiters.com/BoschGroup/744000167412474-public-cloud-data-engineer-f-m-,,
