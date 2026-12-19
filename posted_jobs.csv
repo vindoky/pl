@@ -1,4 +1,11 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Security Threat Modeling Engineer (f/m/x),Full-time,Professional Certification,3 - 5 Years,Warszawa,Information Technology,2026-12-03,2027-03-19,"We are looking for a skilled Cloud Security & Threat Modeling Engineer to join our team focused on product security in the cloud and connected environments. In this role, you will leverage your expertise in threat modeling and cloud security to assess and enhance security architectures for various applications and infrastructures. You will work closely with architects, Dev Ops, IT Security, and product teams to translate risks into actionable security controls. This position is remote, allowing you to work flexibly while contributing to innovative security solutions. If you are passionate about securing cloud-native applications and connected products, this opportunity may be the right fit for you. Your tasks Conducting threat modeling and security risk assessments using STRIDE and MITRE ATT&CK methodologies Assessing cloud security configurations and architectures in AWS and Azure environments Identifying security threats, vulnerabilities, and potential attack surfaces across various systems Reviewing security architectures for Io T, OT, and embedded systems to ensure robust protection Defining security requirements and recommending risk mitigation measures for cloud-to-device communication Performing security assessments of cloud-native applications and APIs to validate security controls Collaborating with development and architecture teams to implement security improvements and best practices Preparing threat modeling documentation, security assessment reports, and risk registers for stakeholders Requirements Minimum 5 years of hands-on experience in cloud, infrastructure, or product security with a focus on AWS security and threat modeling Proven ability to assess AWS/Azure hosted product architectures and cloud-native workloads Experience in defining secure reference architectures, network segmentation requirements, and risk-based security acceptance criteria Hands-on expertise in conducting end-to-end threat modeling and developing Data Flow Diagrams (DFDs)Ability to independently decompose complex product architectures and identify trust boundaries and potential attack paths Advanced level of English Nice to have Experience in OT/Io T, embedded systems, or industrial cybersecurity, along with familiarity with IEC 62443 and industrial protocols Relevant certifications in OT/Io T or IEC 62443, AI/ML security training, or role-specific security certifications Knowledge of AI security assessment and threat modeling of LLMs and AI-enabled security automation AWS Certified Security – Specialty and experience with authorized penetration testing Job no. JOB-X 2793 Sii ensures that all hiring decisions are made solely on the basis of qualifications and competence. We are committed to equal and fair treatment of all, regardless of legally protected characteristics. At Sii, we promote a diverse and inclusive work environment, in full compliance with applicable anti-discrimination laws. Benefits For You Great Place to Work Solid financial situation Contracts with the biggest brands Centre of internal trainings Many experts you can learn from Open and accessible management team Profit sharing Passion Sponsorship program Regular integration events and trips Comfortable and well-equipped offices My Sii app Medical care.",http://sii.pl,https://pl.linkedin.com/company/sii-polska,Sii Poland,https://media.licdn.com/dms/image/v2/D560BAQHNxT67t_9NPQ/company-logo_200_200/company-logo_200_200/0/1716469955869/sii_polska_logo?e=2147483647&v=beta&t=bLpIOihngbUvvnk3NUuRS4Ue0gjcMjGkQ1B5BE-OYQk,,,,http://sii.pl/,,"With over 7 700 Power People, Sii is Poland’s 1 partner for technology consulting, AI-driven digital transformation, engineering, and business services, empowering companies to innovate and grow. 
+
+We support our clients within the scope of testing, software development, infrastructure management, as well as system integration and system maintenance. We execute various projects for 200+ leading worldwide companies from such sectors as automotive, healthcare & life science, financial services, banking and insurance, retail, logistics, consumer products, hi-tech, electronics, industrial engineering, public and utilities.
+
+Fields of expertise: Artificial Intelligence (AI), Software Engineering, Digital Transformation, Data & Analytics, Cloud, Testing & QA, Cybersecurity, IT Infrastructure, DevOps, Service Desk & User Support, Industrial Engineering, Embedded Systems, IoT, Enterprise Platforms (Microsoft 365, Dynamics 365, SAP, Salesforce, ServiceNow, Atlassian, Adobe, Google Cloud, Tricentis, Workday), E-commerce & Digital Experience Platforms, Business Services (BPO), Technology Consulting, Agile, Business Process Automation, and Training Services.",https://pl.linkedin.com/jobs/view/security-threat-modeling-engineer-f-m-x-at-sii-poland-4501631948,2027-03-19,"23 000,00 zł
+ -
+ 30 000,00 zł"
 ServiceNow Developer (f/m/x),Full-time,,1 - 2 Years,Toruń,Information Technology,2026-12-10,2027-03-19,"Service Now Team at Sii provides services to customers from various industries in Europe and the United States. We specialize in improving customer platforms, optimizing and digitizing process flows, and expanding platforms used within the customer organization. Our experience spans ITSM / ITOM / ITAM / HRSD / Sec Ops / SPM modules. As a Service Now Developer, you will join the team working on many projects utilizing various modules and applications on the Service Now platform. Don’t miss this exciting opportunity! Your tasks Analyzing and participating in review sessions – analyzing development needs and taking part in requirement analysis, design reviews, and SCRUM meetings Creating and maintaining documentation and technical solution validation before deployment Developing and administering Service Now, including configuration, security, data management, workflow, integrations (REST/SOAP), platform upgrades, and skipped record reviews Developing solutions, scripting (Business Rules, UI Actions, ACLs, etc.), Flow/Workflow creation, portals, widgets, and dashboards with reporting capabilities Ensuring compliance with internal development standards and identifying automation opportunities to improve user experience Providing support in testing, deployment activities, and mentoring of less-experienced team members Requirements Minimum 2 years of experience as a Service Now Developer Experience with core Service Now modules like Incident Management, Problem Management, Change Management, Service Level Management, CMDB, Knowledge Management, and Service Request Management Methodical and focused approach to work Good analytical and communication skills Excellent command of English, enabling effective and fluent communication Fluent Polish required Residing in Poland required Nice to have Respective Service Now certifications Job no. JOB-BCBBQSii ensures that all hiring decisions are made solely on the basis of qualifications and competence. We are committed to equal and fair treatment of all, regardless of legally protected characteristics. At Sii, we promote a diverse and inclusive work environment, in full compliance with applicable anti-discrimination laws. Benefits For You Great Place to Work Solid financial situation Contracts with the biggest brands Centre of internal trainings Many experts you can learn from Open and accessible management team Profit sharing Passion Sponsorship program Regular integration events and trips Comfortable and well-equipped offices My Sii app Medical care.",http://sii.pl,https://pl.linkedin.com/company/sii-polska,Sii Poland,https://media.licdn.com/dms/image/v2/D560BAQHNxT67t_9NPQ/company-logo_200_200/company-logo_200_200/0/1716469955869/sii_polska_logo?e=2147483647&v=beta&t=bLpIOihngbUvvnk3NUuRS4Ue0gjcMjGkQ1B5BE-OYQk,,,,http://sii.pl/,,"With over 7 700 Power People, Sii is Poland’s 1 partner for technology consulting, AI-driven digital transformation, engineering, and business services, empowering companies to innovate and grow. 
 
 We support our clients within the scope of testing, software development, infrastructure management, as well as system integration and system maintenance. We execute various projects for 200+ leading worldwide companies from such sectors as automotive, healthcare & life science, financial services, banking and insurance, retail, logistics, consumer products, hi-tech, electronics, industrial engineering, public and utilities.
@@ -5341,64 +5348,3 @@ The Eurofins network of companies believes that it is a global leader in food, e
 In under 40 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 employees across a decentralised and entrepreneurial network of over 950 laboratories in over 1,000 independent companies across 57 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
 The Eurofins network generated EUR 7.296 billion revenues in FY 2025, and has been one of the fastest growing listed European companies for almost three decades.",https://jobs.smartrecruiters.com/Eurofins/744000166214740-compensation-data-analyst?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins is an international network of independent life sciences companies, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic, and labelling is accurate.
 The Eurofins network is dedicated to delivering testing services that contribute to the health and safety of society and the planet, and to its corporate responsibility to protect the environment and ensure diversity, equity, and inclusion across its companies around the world.",https://jobs.smartrecruiters.com/Eurofins/744000166214740-compensation-data-analyst,,
-Płatny Staż w Dziale Kadr (k/m),Part-time,"Szukamy właśnie Ciebie, jeśli:
-👍Interesujesz się obszarem
-twardego HR.
-👍 Studiujesz i jesteś dostępny/a
-min. 35 godzin tygodniowo.
-👍 Jesteś
-zorganizowany/a, skrupulatny/a i lubisz wielozadaniowość.
-👍 Jesteś
-otwarty/a, proaktywny/a.
-👍
-Lubisz pracę z ludźmi
-i cenisz współpracę
-zespołową
-.
-👍 Chcesz
-rozwijać się i zdobywać nowe umiejętności.
-👍 Staż w trybie stacjonarnym nie jest dla Ciebie problemem.
-👍Znasz język polski i angielski na poziomie min. B2.",Internship,"Warszawa, Województwo mazowieckie, Poland",Human Resources,2026-12-09,,"Rozpocznij swoją karierę w HR LikeABosch.
-Chcesz zdobyć
-praktyczne doświadczenie w obszarze twardego HR
-i zobaczyć, jak od środka wygląda obsługa procesów kadrowych w dużej, międzynarodowej organizacji?
-Dołącz do zespołu Bosch! Będziesz pracować razem z doświadczonymi specjalistami, poznawać procesy HR w praktyce
-Twoje zadania:
-Wsparcie w kompletowaniu dokumentów i dbałość o ich prawidłowy obieg.
-Pomoc przy wprowadzaniu i aktualizacji danych w systemie kadrowo-płacowym
-Wsparcie przy zakładaniu i aktualizacji akt pracowniczych.
-Wsparcie pracowników w biurze - w bieżących sprawach i pytaniach.
-Pomoc w przygotowywaniu raportów i analiz dotyczących absencji, badań okresowych, benefitów itp.
-Pomoc w archiwizacji dokumentów.
-Współpraca i wsparcie przy projektach i procesach prowadzonych w dziale.
-
-Szukamy właśnie Ciebie, jeśli:
-👍Interesujesz się obszarem
-twardego HR.
-👍 Studiujesz i jesteś dostępny/a
-min. 35 godzin tygodniowo.
-👍 Jesteś
-zorganizowany/a, skrupulatny/a i lubisz wielozadaniowość.
-👍 Jesteś
-otwarty/a, proaktywny/a.
-👍
-Lubisz pracę z ludźmi
-i cenisz współpracę
-zespołową
-.
-👍 Chcesz
-rozwijać się i zdobywać nowe umiejętności.
-👍 Staż w trybie stacjonarnym nie jest dla Ciebie problemem.
-👍Znasz język polski i angielski na poziomie min. B2.
-
-Co oferujemy?
-Płatny staż w oparciu o umowę zlecenia (min. 6 miesięcy).
-Elastyczne podejście do współpracy w okresie sesji tak, by był czas na przygotowanie się do egzaminów.
-Ciekawe zadania i realny wpływ na projekty HR.
-Poznanie specyfiki pracy w międzynarodowej korporacji – będziesz mieć możliwość posługiwania się j. angielskim przy codziennych zadaniach.
-Lunch Karta Pluxee
-Preferencyjne warunki Karty MultiSport
-5 dni płatnej przerwy po 6 miesiącach współpracy
-Brzmi dobrze? Nie czekaj –
-aplikuj już dziś!
-🚀",https://jobs.smartrecruiters.com/BoschGroup/744000166262504-p-atny-staz-w-dziale-kadr-k-m-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"W Bosch kształtujemy przyszłość, tworząc wysokiej jakości technologie i usługi, które wzbudzają entuzjazm i wzbogacają życie ludzi. Składamy naszym pracownikom obietnicę, której dotrzymujemy: razem rozwijamy się, cieszymy się pracą i wzajemnie się inspirujemy.",https://jobs.smartrecruiters.com/BoschGroup/744000166262504-p-atny-staz-w-dziale-kadr-k-m-,,
