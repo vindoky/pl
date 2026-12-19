@@ -1,4 +1,9 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Junior Data Engineer (f/m/x),Full-time,,1 - 2 Years,Poznań,Information Technology,2026-11-24,2027-03-19,"Are you looking to develop your career at the intersection of data analytics and data engineering? Join a long-term project where you will work with data, reporting, and data pipelines, using tools such as Power BI and Databricks. We are looking for a junior-level specialist with first-hand experience in data analytics who would like to further develop their technical skills in the data engineering area. The role is based on a hybrid model with 2 days per week in the office in Poznań. Your tasks Analyzing data and translating business needs into meaningful insights Creating and maintaining reports and dashboards in Power BIWorking with data in the Databricks environment Supporting the development and maintenance of data pipelines Preparing and transforming data for analytical and reporting purposes Ensuring data quality and consistency across reporting solutions Collaborating with business and technical stakeholders in an international environment Developing your skills across data analytics and data engineering Requirements Minimum 2 years of experience in data engineering or analytics Hands-on experience with Power BIFamiliarity with Databricks Basic understanding of data pipelines, data transformation, and data processing Good analytical thinking and ability to work with data Very good English Availability to work from the Poznań office 2 days per week Nice to have Experience with cloud platforms such as Azure or AWSJob no. JOB-M 72 LXSii ensures that all hiring decisions are made solely on the basis of qualifications and competence. We are committed to equal and fair treatment of all, regardless of legally protected characteristics. At Sii, we promote a diverse and inclusive work environment, in full compliance with applicable anti-discrimination laws. Benefits For You Great Place to Work Solid financial situation Contracts with the biggest brands Centre of internal trainings Many experts you can learn from Open and accessible management team Profit sharing Passion Sponsorship program Regular integration events and trips Comfortable and well-equipped offices My Sii app Medical care.",http://sii.pl,https://pl.linkedin.com/company/sii-polska,Sii Poland,https://media.licdn.com/dms/image/v2/D560BAQHNxT67t_9NPQ/company-logo_200_200/company-logo_200_200/0/1716469955869/sii_polska_logo?e=2147483647&v=beta&t=bLpIOihngbUvvnk3NUuRS4Ue0gjcMjGkQ1B5BE-OYQk,,,,http://sii.pl/,,"With over 7 700 Power People, Sii is Poland’s 1 partner for technology consulting, AI-driven digital transformation, engineering, and business services, empowering companies to innovate and grow. 
+
+We support our clients within the scope of testing, software development, infrastructure management, as well as system integration and system maintenance. We execute various projects for 200+ leading worldwide companies from such sectors as automotive, healthcare & life science, financial services, banking and insurance, retail, logistics, consumer products, hi-tech, electronics, industrial engineering, public and utilities.
+
+Fields of expertise: Artificial Intelligence (AI), Software Engineering, Digital Transformation, Data & Analytics, Cloud, Testing & QA, Cybersecurity, IT Infrastructure, DevOps, Service Desk & User Support, Industrial Engineering, Embedded Systems, IoT, Enterprise Platforms (Microsoft 365, Dynamics 365, SAP, Salesforce, ServiceNow, Atlassian, Adobe, Google Cloud, Tricentis, Workday), E-commerce & Digital Experience Platforms, Business Services (BPO), Technology Consulting, Agile, Business Process Automation, and Training Services.",https://pl.linkedin.com/jobs/view/junior-data-engineer-f-m-x-at-sii-poland-4493896775,2027-03-19,
 Senior DevOps Engineer,Full-time,Bachelor's Degree,,Gdańsk,Semiconductor Manufacturing,2026-12-10,2027-03-19,"Salary Range: PLN 260, 400 - 352, 200 PLNSubject to alignment to the responsibilities and duties of the role About The Job Build reliable delivery workflows that help engineers test and deploy Go applications and Kubernetes-native services. In Graphcore’s Software Platform division, you’ll build CI/CD pipelines that help engineers test changes, get fast feedback and deploy reliably. This work supports secure, repeatable and auditable releases across environments. The challenge is keeping pipelines fast without weakening the checks and safeguards teams rely on. You’ll monitor and troubleshoot performance, then improve feedback and deployment reliability. You’ll automate infrastructure provisioning and configuration with tools such as Terraform, Helm or Ansible. You’ll apply Kubernetes, container and cloud-native practices to make deployments secure and repeatable. Working closely with software engineers, you’ll support Go build and testing workflows and integrate Dev Ops practices into development. You’ll also partner across teams to resolve infrastructure and deployment issues. The team and culture You’ll work closely with software engineers to integrate Dev Ops practices into their development lifecycle. When infrastructure or deployment issues arise, you’ll collaborate across functions to troubleshoot and resolve them. What We’re Looking For Proven experience as a Dev Ops Engineer in cloud-native environments Hands-on experience with Kubernetes, Docker and container orchestration Experience building CI/CD pipelines, such as with Git Lab CI or Git Hub Actions, and supporting Go application testing Proficiency in scripting and infrastructure automation, with tools such as Python, Bash, Terraform, Helm or Ansible Strong Linux skills and an understanding of networking, security and system administration Familiarity with a cloud platform such as AWS, GCP or Azure, plus problem-solving and communication skills While we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes. Benefits Flexible working: Balance your work and personal life with greater flexibility Comprehensive healthcare and dental cover: Premium medical and dental insurance, with the option to extend cover to your family Phantom equity: Share in Graphcore’s success Fitness and wellbeing support: A fully funded Medicover gym card, giving you access to a wide range of gyms, fitness classes and leisure centres Financial protection: Death and disability insurance, providing financial security for you and your loved ones Retirement savings: Build your financial future, with a 4% employer contribution from Graphcore, alongside your own contributions Employee Assistance Programme (EAP): Confidential advice and support for you and your family across a range of personal, financial and wellbeing matters We welcome people from all backgrounds and experiences and are committed to building an inclusive environment where everyone can do their best work. We’re an equal opportunity employer and recognise that everyone brings different strengths and perspectives. If you need any adjustments during the interview process, just let us know - we’re happy to support you. Sponsorship Applicants must have the legal right to work in Poland. Unfortunately, we are unable to provide visa sponsorship or support visa applications for this role. Access to controlled technology Some roles at Graphcore involve access to technology subject to U. S. export control regulations. Depending on the role, we may need to assess whether export authorisation is required, taking account of factors such as work location, citizenship and immigration status. Where authorisation is required, this may affect whether or when you can start the role. We’ll explain any relevant requirements during the recruitment process. Join the Team at Graphcore Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry. As part of the Soft Bank Group, Graphcore is a member of an elite family of companies responsible for some of the world’s most transformative technologies. Together, they share a bold vision: to enable Artificial Super Intelligence and ensure its benefits are accessible to everyone. Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives. A melting pot of AI research specialists, silicon designers, software engineers and systems architects, Graphcore brings together deep expertise to solve complex problems and deliver meaningful progress in AI compute. Would you help strengthen the delivery workflows behind Graphcore’s Go applications and Kubernetes-native services? Apply today.",http://www.graphcore.ai/careers,https://uk.linkedin.com/company/graphcore,Graphcore,https://media.licdn.com/dms/image/v2/C510BAQGNIENP-jbVAA/company-logo_200_200/company-logo_200_200/0/1631315269244?e=2147483647&v=beta&t=1zXA1kFYHz8L3k9dRWdOyhWG73e7e9k7OJIC_F6Nwzg,Semiconductor Manufacturing,2016,Privately Held,http://www.graphcore.ai,"Bristol, Bristol","At Graphcore, we’re building the future of AI compute. 
 
 We’re a team of semiconductor, software and AI experts, with deep experience in creating the complete AI compute stack - from silicon and software to infrastructure at datacenter scale. 
@@ -6378,90 +6383,3 @@ Cafeteria System with multiple benefits (incl. MultiSport, shopping vouchers, ci
 Prepaid Lunch Card
 Number of benefits for families (for instance summer camps for kids)
 Non-working day on the 31st of December",https://jobs.smartrecruiters.com/BoschGroup/744000164787179-cybersecurity-manager-f-m-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people's lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference.",https://jobs.smartrecruiters.com/BoschGroup/744000164787179-cybersecurity-manager-f-m-,,
-IT Product & Service Manager – Digital Analytics (f/m),Full-time,"Required Skills and Competencies:
-Digital Analytics Expertise:
-High-level mastery of Google Analytics, Google Tag Manager, Mouseflow, and related analytics technologies to drive global measurement and data quality standards.
-Digital Measurement & Tracking
-: Strong understanding of web analytics and tracking concepts and the ability to translate business questions and measurement requirements into scalable analytics solutions.
-Advanced SaaS Management
-: Proven experience managing enterprise SaaS solutions within corporate governance, compliance, and security frameworks.
-Product Lifecycle Ownership
-: Expertise in end-to-end product/service lifecycle planning, roadmap definition, and service level management (SLA/SLO).
-Financial Stewardship & Budgeting
-: Experience in managing service economics, including total cost of ownership (TCO), budgeting, and financial reporting.
-Vendor & Contract Management
-: Experience in vendor & contract management, managing third-party cloud licenses ensuring effective collaboration and reliable supplier delivery.
-Data Privacy & Compliance Governance
-: Advanced knowledge of data protection requirements, consent/consentless tracking approaches, cookies, browser restrictions, and privacy-oriented measurement.
-Stakeholder & Demand Management
-: Strong skills in gathering requirements and managing expectations across website owners, business units, IT teams, Privacy & Legal, and management.
-Strong Communication Skills
-: Ability to effectively bridge business, analytics, privacy, and technical stakeholders in a global organization.
-Risk & Security Management
-: Solid competence in risk assessment, information security requirements, and business continuity for analytics services.",Associate,"Warszawa, Województwo mazowieckie, Poland",Information Technology,2026-12-03,,"The
-IT Product & Service Manager (PSM) for Digital Analytics
-is responsible for the end-to-end lifecycle management of Bosch’s global digital analytics services, including
-Google Marketing Platform, Google Tag Manager, Mouseflow, and Echometrics
-.
-The PSM coordinates the global use of analytics solutions across Bosch and works closely with website owners, privacy/legal stakeholders, IT teams, and technology providers to enable
-maximum actionable insights while ensuring compliant and privacy-conscious tracking
-.
-Product & Service Management
-Product lifecycle and roadmap management
-Service Level Management (SLA/SLO)
-Budgeting and financial management
-Vendor and contract management
-Demand and stakeholder management
-Digital Analytics
-Google Marketing Platform & Google Tag Manager
-Mouseflow & Echometrics
-Web analytics and tracking
-Measurement and data quality
-Global analytics standards and best practices
-Governance & Compliance
-Data privacy and tracking compliance
-Consent and consentless tracking approaches
-Analytics governance and standardization
-Risk and information security management
-Collaboration with website owners, Privacy & Legal, and IT teams
-
-Required Skills and Competencies:
-Digital Analytics Expertise:
-High-level mastery of Google Analytics, Google Tag Manager, Mouseflow, and related analytics technologies to drive global measurement and data quality standards.
-Digital Measurement & Tracking
-: Strong understanding of web analytics and tracking concepts and the ability to translate business questions and measurement requirements into scalable analytics solutions.
-Advanced SaaS Management
-: Proven experience managing enterprise SaaS solutions within corporate governance, compliance, and security frameworks.
-Product Lifecycle Ownership
-: Expertise in end-to-end product/service lifecycle planning, roadmap definition, and service level management (SLA/SLO).
-Financial Stewardship & Budgeting
-: Experience in managing service economics, including total cost of ownership (TCO), budgeting, and financial reporting.
-Vendor & Contract Management
-: Experience in vendor & contract management, managing third-party cloud licenses ensuring effective collaboration and reliable supplier delivery.
-Data Privacy & Compliance Governance
-: Advanced knowledge of data protection requirements, consent/consentless tracking approaches, cookies, browser restrictions, and privacy-oriented measurement.
-Stakeholder & Demand Management
-: Strong skills in gathering requirements and managing expectations across website owners, business units, IT teams, Privacy & Legal, and management.
-Strong Communication Skills
-: Ability to effectively bridge business, analytics, privacy, and technical stakeholders in a global organization.
-Risk & Security Management
-: Solid competence in risk assessment, information security requirements, and business continuity for analytics services.
-
-Bosch’s culture of innovation and digital transformation offers you a fantastic platform to grow your skills and enhance your network. We are dedicated to building a warm, open, transparent, and inclusive work environment for all.
-Work LikeABosch:
-Employment Contract
-Competitive salary + annual bonus
-Hybrid work with flexible working hours
-Referral Bonus Program
-Copyright costs for IT employees
-Grow LikeABosch:
-Complex environment of working, professional support and possibility to share knowledge and best practices
-Ongoing development opportunities in a multinational environment
-Broad access to professional trainings (incl. language courses), conferences and webinars
-Live LikeABosch:
-Private medical care and life insurance
-Cafeteria System with multiple benefits (incl. MultiSport, shopping vouchers, cinema tickets, etc.)
-Prepaid Lunch Card
-Number of benefits for families (for instance summer camps for kids)
-Non-working day on the 31st of December",https://jobs.smartrecruiters.com/BoschGroup/744000164988899-it-product-service-manager-digital-analytics-f-m-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other.
-Join in and feel the difference!",https://jobs.smartrecruiters.com/BoschGroup/744000164988899-it-product-service-manager-digital-analytics-f-m-,,
