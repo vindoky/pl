@@ -1,4 +1,107 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Paid Internship in AI Application Team (f/m),Intern,"✅ We are looking for you if you:
+Are currently pursuing a degree in Computer Science, Software Engineering, Artificial Intelligence, Data Science, or a related field.
+Have solid foundational knowledge of
+Python
+, including data structures, programming fundamentals, and writing clean, maintainable code.
+Have a basic understanding of
+HTML, CSS, JavaScript
+, and frontend development principles.
+Have initial experience with
+React
+or a similar frontend framework, including component-based development and basic state management.
+Have practical experience using
+Git
+and understand version control fundamentals (commit, push, pull, branching, merging).
+Understand fundamental software engineering concepts such as: Object-Oriented Programming (OOP), SOLID principles, Unit Testing, Clean Code practices.
+Have good analytical and problem-solving skills.
+Are comfortable communicating in English and Polish (minimum B2 level).
+Are available to work 30-35 hours per week.
+⭐ Nice to Have:
+Experience with AI Agent frameworks such as
+LangGraph
+,
+AutoGen
+, CrewAI, or similar.
+Practical experience working with
+LLM APIs
+(OpenAI, Anthropic, Azure OpenAI, etc.).
+Understanding of
+Retrieval-Augmented Generation (RAG)
+concepts and architectures.
+Knowledge of
+Prompt Engineering
+techniques, including prompt design, testing, and optimization.
+Familiarity with SQL databases or vector databases such as
+Qdrant
+.
+Experience with Manual testing/Automated testing/Selenium
+🆒 We appreciate in CV links to personal projects involving AI applications, chatbots, or intelligent assistants.",Internship,"Warszawa, Województwo mazowieckie, Poland",Information Technology,2026-12-21,,"Are you passionate about Artificial Intelligence and eager to gain hands-on experience building modern applications powered by Large Language Models (LLMs)?
+Join our AI team and help create innovative solutions at the intersection of backend and frontend development.
+As an
+AI Application Intern
+, you will support the development of AI-powered tools, dashboards, and agentic solutions used by internal stakeholders. Working alongside experienced engineers, you will gain practical experience in Python, React, software engineering best practices, and modern AI technologies while contributing to real projects with real impact.
+If you're excited about coding, exploring AI technologies, and learning in a collaborative environment, we'd love to hear from you!
+Your Responsibilities:
+Supporting the development of AI-powered applications and tools.
+Designing and implementing user interfaces using React and modern frontend technologies.
+Developing simple backend components and scripts in Python.
+Integrating frontend applications with backend services and APIs.
+Collaborating with team members using Git and version control best practices.
+Participating in code reviews, testing activities, and technical discussions.
+Supporting the development of LLM-based and agentic solutions.
+Assisting in documenting solutions, processes, and application functionality.
+Contributing to application quality through manual and automated testing activities.
+
+✅ We are looking for you if you:
+Are currently pursuing a degree in Computer Science, Software Engineering, Artificial Intelligence, Data Science, or a related field.
+Have solid foundational knowledge of
+Python
+, including data structures, programming fundamentals, and writing clean, maintainable code.
+Have a basic understanding of
+HTML, CSS, JavaScript
+, and frontend development principles.
+Have initial experience with
+React
+or a similar frontend framework, including component-based development and basic state management.
+Have practical experience using
+Git
+and understand version control fundamentals (commit, push, pull, branching, merging).
+Understand fundamental software engineering concepts such as: Object-Oriented Programming (OOP), SOLID principles, Unit Testing, Clean Code practices.
+Have good analytical and problem-solving skills.
+Are comfortable communicating in English and Polish (minimum B2 level).
+Are available to work 30-35 hours per week.
+⭐ Nice to Have:
+Experience with AI Agent frameworks such as
+LangGraph
+,
+AutoGen
+, CrewAI, or similar.
+Practical experience working with
+LLM APIs
+(OpenAI, Anthropic, Azure OpenAI, etc.).
+Understanding of
+Retrieval-Augmented Generation (RAG)
+concepts and architectures.
+Knowledge of
+Prompt Engineering
+techniques, including prompt design, testing, and optimization.
+Familiarity with SQL databases or vector databases such as
+Qdrant
+.
+Experience with Manual testing/Automated testing/Selenium
+🆒 We appreciate in CV links to personal projects involving AI applications, chatbots, or intelligent assistants.
+
+What we offer:
+Cooperation based on a civil-law contract (minimum 6 months)
+Hybrid collaboration model with access to a modern office in Warsaw
+Flexible scheduling of task delivery, allowing you to combine it with your studies
+Practical knowledge sharing within international team
+Learning and mentoring support from best Experts in the field
+A dynamic work environment with a friendly atmosphere
+Prepaid Lunch Card Pluxee
+Special offer for MultiSport Student
+Additional 5 paid days of break granted after 6 months of cooperation",https://jobs.smartrecruiters.com/BoschGroup/744000168197530-paid-internship-in-ai-application-team-f-m-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we enjoy our work, we inspire each other, we provide equal growth opportunities for all team members, all roles are represented in all countries. We grow together!",https://jobs.smartrecruiters.com/BoschGroup/744000168197530-paid-internship-in-ai-application-team-f-m-,,
 Płatny Staż w Zespole Rekrutacji (k/m),Intern,"Szukamy właśnie Ciebie jeśli:
 Interesuje Cię obszar rekrutacji i HR.
 Płynnie komunikujesz się w j. polskim i angielskim.
@@ -3817,10 +3920,3 @@ Jesteśmy też pracodawcą: https://www.praca.pl/748611,portal_praca_pl,warszawa
 Praca.pl is one of the most popular Poland's recruitment websites. Every day we post hundreds of jobs from all categories and locations. We are visited by over million real users monthly and thanks to our partner websites our jobs reach over 4 million people who actively seek new job opportunities.
 
 We create and develop effective and easy to use tools that help companies source human capital and simplify the recruitment process. Our chief value is the success of our client. Success means choosing the best candidate for a particular position. We guarantee a great number of views of your advertisement which means your ad will never remain unanswered.",https://pl.linkedin.com/jobs/view/ksi%C4%99gowa-ksi%C4%99gowy-at-praca-pl-4502224668,2027-03-18,
-Software Supply Chain Security Engineer (f/m/x),Full-time,,3 - 5 Years,Kraków,Information Technology,2026-12-16,2027-03-18,"We are looking for a skilled Software Supply Chain Security Engineer to join our team, focusing on product security in the context of industrial cybersecurity and connected products. You will play a pivotal role in assessing and modeling security risks associated with software dependencies and cloud infrastructure. Collaborating with architects, Dev Ops, IT Security, and product teams, you will translate complex security challenges into actionable controls. This remote position allows you to work flexibly while contributing to the security of innovative solutions. If you are passionate about enhancing security in software supply chains and connected environments, this opportunity may be the right fit for you. Your tasks Performing Software Composition Analysis (SCA) to identify vulnerabilities and security risks in software dependencies Generating, validating, and maintaining Software Bills of Materials (SBOMs) using Cyclone DX and SPDX standards Managing software component inventories and assessing third-party dependency risks Configuring and maintaining SCA tools such as Black Duck, Mend, and Git Hub Advanced Security Integrating dependency, binary, and container security scanning into CI/CD pipelines Conducting vulnerability assessments, triage, and exploitability analysis using CVE, CWE, and EPSS data Defining security policies, risk thresholds, and security quality gates Supporting vulnerability remediation and providing technical guidance to development teams Monitoring security vulnerabilities throughout the product lifecycle and managing security exceptions Evaluating and improving SCA and SBOM processes, tools, and automation capabilities Requirements Minimum 5 years of hands-on experience in cybersecurity, product security, or software supply chain security Deep understanding of direct and transitive dependencies, package ecosystems, and software supply chain risks Strong practical experience with enterprise SCA tools including policy configuration and vulnerability validation Expertise in generating and managing SBOMs using Cyclone DX and SPDX formats Ability to establish and own SCA and SBOM processes and continuous vulnerability management throughout the product lifecycle Strong experience working with SRE and product development teams to integrate security scanning into CI/CD pipelines Ability to define risk-based security policies and remediation criteria Advanced level of English Nice to have Experience in OT/Io T, embedded systems, or industrial cybersecurity; familiarity with IEC 62443 Relevant OT/Io T or IEC 62443 certification, AI/ML or Generative AI security training Experience in AI security assessment and threat modeling of LLMs and AI agents Software supply chain security certifications and AI-assisted dependency risk analysis Job no. JOB-2 Z 4 MASii ensures that all hiring decisions are made solely on the basis of qualifications and competence. We are committed to equal and fair treatment of all, regardless of legally protected characteristics. At Sii, we promote a diverse and inclusive work environment, in full compliance with applicable anti-discrimination laws. Benefits For You Great Place to Work Solid financial situation Contracts with the biggest brands Centre of internal trainings Many experts you can learn from Open and accessible management team Profit sharing Passion Sponsorship program Regular integration events and trips Comfortable and well-equipped offices My Sii app Medical care.",http://sii.pl,https://pl.linkedin.com/company/sii-polska,Sii Poland,https://media.licdn.com/dms/image/v2/D560BAQHNxT67t_9NPQ/company-logo_200_200/company-logo_200_200/0/1716469955869/sii_polska_logo?e=2147483647&v=beta&t=bLpIOihngbUvvnk3NUuRS4Ue0gjcMjGkQ1B5BE-OYQk,,,,http://sii.pl/,,"With over 7 700 Power People, Sii is Poland’s 1 partner for technology consulting, AI-driven digital transformation, engineering, and business services, empowering companies to innovate and grow. 
-
-We support our clients within the scope of testing, software development, infrastructure management, as well as system integration and system maintenance. We execute various projects for 200+ leading worldwide companies from such sectors as automotive, healthcare & life science, financial services, banking and insurance, retail, logistics, consumer products, hi-tech, electronics, industrial engineering, public and utilities.
-
-Fields of expertise: Artificial Intelligence (AI), Software Engineering, Digital Transformation, Data & Analytics, Cloud, Testing & QA, Cybersecurity, IT Infrastructure, DevOps, Service Desk & User Support, Industrial Engineering, Embedded Systems, IoT, Enterprise Platforms (Microsoft 365, Dynamics 365, SAP, Salesforce, ServiceNow, Atlassian, Adobe, Google Cloud, Tricentis, Workday), E-commerce & Digital Experience Platforms, Business Services (BPO), Technology Consulting, Agile, Business Process Automation, and Training Services.",https://pl.linkedin.com/jobs/view/software-supply-chain-security-engineer-f-m-x-at-sii-poland-4501647249,2027-03-18,"23 000,00 zł
- -
- 30 000,00 zł"
