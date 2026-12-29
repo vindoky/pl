@@ -1,4 +1,150 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Application Specialist – Stibo STEP (PIM/MDM) W/M,Full-time,"Stibo STEP Experience:
+Around
+2–4+ years
+of hands-on experience configuring, administering, or supporting the
+Stibo Systems STEP
+platform (or comparable enterprise PIM/MDM solutions with practical Stibo STEP exposure).
+Data Modeling & Web UI:
+Good practical knowledge of STEP data modeling (product hierarchies, classifications, attributes, LOVs), Web UI configuration, and user/group permissions.
+Scripting:
+Working proficiency in
+JavaScript
+for writing and maintaining STEP business rules, conditions, and workflow actions.
+Integrations:
+Practical experience with STEP Inbound/Outbound Integration Endpoints,
+STEPXML
+,
+REST APIs
+, and JSON/XML data formats.
+Troubleshooting & SQL:
+Solid analytical skills in log analysis and system troubleshooting, supported by a good working knowledge of relational databases and
+SQL
+queries.
+Methodologies & Tooling:
+Familiarity with
+Agile
+ways of working (Scrum/Kanban), Jira, Confluence, Git, and core
+ITIL
+processes (Incident, Problem, and Change Management).
+Education:
+Bachelor’s or Master’s degree in Computer Science, Business Informatics, Information Technology, or equivalent practical experience.
+Mindset & Languages:
+Proactive, structured team player eager to deepen PIM/MDM expertise, with strong communication skills and
+fluent command of English
+(spoken and written).
+Nice to have
+Experience with enterprise message brokers (e.g.,
+Kafka, MQ
+),
+Linux/Cloud
+diagnostics, database performance tuning, or Stibo STEP version upgrades.
+Understanding of product data governance, digital asset lifecycles (MAM), or
+SAP ERP / PLM
+integrations—ideally in large-scale industrial, manufacturing, or e-Commerce environments.",Mid-Senior Level,"Warszawa, Województwo mazowieckie, Poland",Information Technology,2026-12-29,,"Join
+Bosch Digital
+as an
+Application Specialist – Stibo STEP
+and play an active hands-on role in developing, configuring, and maintaining our enterprise Product Information Management (PIM), Master Data Management (PMDM), and Media Asset Management (MAM) platform. Working closely with experienced product and IT specialists across our global digital organization, you will help ensure that accurate, comprehensive product data flows reliably from upstream systems (such as SAP ERP and PLM) to global markets, business units, and digital e-Commerce channels worldwide.
+What makes this role stand out?
+Real Impact & Room to Grow:
+Hands-on influence on a central enterprise PIM platform within
+Bosch Digital
+—contributing to configuration choices, release quality, and continuous improvements while further developing your MDM expertise.
+Modern Cloud & API Stack:
+Everyday work with modern Stibo STEP releases hosted in cloud infrastructure and connected via APIs and event-driven integrations.
+Global Business Reach:
+Direct contribution to enterprise-scale digital commerce and product data solutions supporting Bosch businesses and customers around the world.
+Tasks
+Administer & Maintain the Platform:
+Ensure smooth day-to-day technical operation of the Stibo Systems STEP platform across production and non-production environments by monitoring system health, background processes, and execution queues.
+Configure Data Models & Business Logic:
+Build, adjust, and maintain data models, object types, attributes, classifications, and Lists of Values (LOVs), as well as business rules, actions, and workflows using
+JavaScript
+and the
+STEP API
+.
+Customize UI & Access Rights:
+Configure and update STEP Web UI and workbench screens, user privilege models, and role-based access control (RBAC).
+Support System Integrations:
+Configure, monitor, and troubleshoot Inbound and Outbound Integration Endpoints (
+STEPXML, JSON, CSV, REST APIs
+) connecting Stibo STEP with
+SAP ERP
+, PLM, MAM, and downstream e-Commerce channels.
+Participate in Releases & Upgrades:
+Support platform upgrades, patches, and hotfixes, promoting configurations across environments (Dev, Test, Staging, Prod) using version control and
+CI/CD
+pipelines.
+Handle 3rd-Level Troubleshooting:
+Diagnose and resolve complex application incidents, queue bottlenecks, and data anomalies, contributing to root-cause analyses (RCA) and preventative fixes.
+Collaborate & Optimize:
+Help maintain clean configurations and documentation, optimize everyday platform performance, and collaborate with cross-functional
+Bosch Digital
+teams, external delivery partners, and Stibo Systems support.
+
+Stibo STEP Experience:
+Around
+2–4+ years
+of hands-on experience configuring, administering, or supporting the
+Stibo Systems STEP
+platform (or comparable enterprise PIM/MDM solutions with practical Stibo STEP exposure).
+Data Modeling & Web UI:
+Good practical knowledge of STEP data modeling (product hierarchies, classifications, attributes, LOVs), Web UI configuration, and user/group permissions.
+Scripting:
+Working proficiency in
+JavaScript
+for writing and maintaining STEP business rules, conditions, and workflow actions.
+Integrations:
+Practical experience with STEP Inbound/Outbound Integration Endpoints,
+STEPXML
+,
+REST APIs
+, and JSON/XML data formats.
+Troubleshooting & SQL:
+Solid analytical skills in log analysis and system troubleshooting, supported by a good working knowledge of relational databases and
+SQL
+queries.
+Methodologies & Tooling:
+Familiarity with
+Agile
+ways of working (Scrum/Kanban), Jira, Confluence, Git, and core
+ITIL
+processes (Incident, Problem, and Change Management).
+Education:
+Bachelor’s or Master’s degree in Computer Science, Business Informatics, Information Technology, or equivalent practical experience.
+Mindset & Languages:
+Proactive, structured team player eager to deepen PIM/MDM expertise, with strong communication skills and
+fluent command of English
+(spoken and written).
+Nice to have
+Experience with enterprise message brokers (e.g.,
+Kafka, MQ
+),
+Linux/Cloud
+diagnostics, database performance tuning, or Stibo STEP version upgrades.
+Understanding of product data governance, digital asset lifecycles (MAM), or
+SAP ERP / PLM
+integrations—ideally in large-scale industrial, manufacturing, or e-Commerce environments.
+
+Benefits:
+We would like to offer you a number of amenities for you and your loved ones.
+Work:
+Contract of employment and a competitive salary (together with an annual bonus);
+Flexible working hours alongside a hybrid work model;
+Referral Bonus Program;
+Canteen in the office with co-financed lunches.
+Grow:
+Complex working environment, professional support, and the opportunity to share knowledge and best practices;
+Ongoing development opportunities in a multinational environment;
+Broad access to professional trainings, conferences, and webinars;
+Language courses.
+Live:
+Private medical care and life insurance;
+MultiSport card and sports teams;
+A range of benefits for families (for instance, summer camps for kids);
+Additional non-working day on December 31st;
+Discounts on Bosch products.",https://jobs.smartrecruiters.com/BoschGroup/744000169250657-application-specialist-stibo-step-pim-mdm-w-m?oga=true,,Bosch Group,,Information Technology And Services,,,,,"Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000169250657-application-specialist-stibo-step-pim-mdm-w-m,,
 Kucharz / Kucharka,Full-time,,,Postomino,,2026-12-22,2027-03-29,"Opis stanowiska Przygotowywanie dań serwowanych w formie bufetu Obróbka i przygotowanie składników Proponowanie nowych potraw Wymagania Wykształcenie kierunkowe i min. 2 lata doświadczenia Książeczka sanepidowska Samodzielność, kreatywność, praca zespołowa DyspozycyjnośćOferujemy Praca zmianowa w renomowanym obiekcie Atrakcyjne wynagrodzenie i możliwość awansu Zakwaterowanie na miejscu Informacje.",http://www.praca.pl,https://pl.linkedin.com/company/praca-pl,Praca.pl,https://media.licdn.com/dms/image/v2/D4D0BAQGZlApMttKiOw/company-logo_200_200/company-logo_200_200/0/1699884254377/praca_pl_logo?e=2147483647&v=beta&t=ltfxD7ZLKKoQg35c5oAnAnZbNNBrHbgM0G6u5KcB3iE,,,,http://www.praca.pl,,"🎯Jesteśmy jednym z czołowych portali pracy w Polsce. 
 🎯Codziennie mamy na stronie tysiące aktualnych ogłoszeń o pracę z kraju i zagranicy.
 🎯 Dostarczamy informacji o rynku pracy, motywujemy i radzimy jak znaleźć wymarzoną pracę. 
@@ -4046,10 +4192,3 @@ In House Lawyer,Full-time,,,Łódź,Business Consulting and Services,2026-06-03,
 Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited (“DTTL”), its global network of member firms, and their related entities. DTTL (also referred to as “Deloitte Global”) and each of its member firms are legally separate and independent entities. DTTL does not provide services to clients. Please see www.deloitte.com/about to learn more.
 
 The content on this page contains general information only, and none of Deloitte Touche Tohmatsu Limited, its member firms, or their related entities (collectively the “Deloitte Network”) is, by means of this publication, rendering professional advice or services. Before making any decision or taking any action that may affect your finances or your business, you should consult a qualified professional adviser. No entity in the Deloitte Network shall be responsible for any loss whatsoever sustained by any person who relies on content from this page.",https://pl.linkedin.com/jobs/view/in-house-lawyer-at-deloitte-4503834584,2027-03-26,
-Senior Control Manager - AI Governance,Full-time,,3 - 5 Years,Białystok,Information Technology,2026-11-27,2027-03-26,"We are looking for a Senior Control Manager to join our AI Governance team. In this role, you will support the design, implementation, and improvement of technology risk and control management processes within the banking sector, with a particular focus on AI-related risks and governance. You will work closely with stakeholders across the organization to ensure effective controls, regulatory compliance, and alignment with industry standards. Your expertise will help strengthen risk management practices and support the responsible use of AI technologies. Your tasks Supporting the design of risk and control management processes to ensure alignment with bank requirements and industry best practices Measuring and monitoring risk and control management processes to achieve defined objectives and outcomes Executing risk and control management and governance processes in a timely and consistent manner Proactively identifying opportunities to challenge and improve existing processes and practices Managing stakeholders across all lines of defense, providing operational support and guidance as needed Supporting the identification and management of technology, cyber, data, and AI-related risks and controls Providing operational support, reporting, and guidance to improve risk and control management processes Requirements Minimum 5 years of hands-on experience in technology, cyber, and data risk and controls within an AI-enabled environment Understanding of AI-related risks, controls, and their impact on technology risk management Experience or knowledge of AI lifecycle management, Responsible AI, and AI Governance Familiarity with AI-related risks across areas such as model risk, legal, and regulatory compliance Strong understanding of risk and control management processes and governance frameworks Ability to identify control gaps, assess risks, and support improvements in control effectiveness Experience working with stakeholders across different business and technology teams Strong analytical, communication, and problem-solving skills Fluent English Visit the Krakow office twice a month Nice to have Experience in a banking or financial services environment Knowledge of emerging risks and trends in technology and cybersecurity Job no. JOB-67 HVNSii ensures that all hiring decisions are made solely on the basis of qualifications and competence. We are committed to equal and fair treatment of all, regardless of legally protected characteristics. At Sii, we promote a diverse and inclusive work environment, in full compliance with applicable anti-discrimination laws. Benefits For You Great Place to Work Solid financial situation Contracts with the biggest brands Centre of internal trainings Many experts you can learn from Open and accessible management team Profit sharing Passion Sponsorship program Regular integration events and trips Comfortable and well-equipped offices My Sii app Medical care.",http://sii.pl,https://pl.linkedin.com/company/sii-polska,Sii Poland,https://media.licdn.com/dms/image/v2/D560BAQHNxT67t_9NPQ/company-logo_200_200/company-logo_200_200/0/1716469955869/sii_polska_logo?e=2147483647&v=beta&t=bLpIOihngbUvvnk3NUuRS4Ue0gjcMjGkQ1B5BE-OYQk,,,,http://sii.pl/,,"With over 7 700 Power People, Sii is Poland’s 1 partner for technology consulting, AI-driven digital transformation, engineering, and business services, empowering companies to innovate and grow. 
-
-We support our clients within the scope of testing, software development, infrastructure management, as well as system integration and system maintenance. We execute various projects for 200+ leading worldwide companies from such sectors as automotive, healthcare & life science, financial services, banking and insurance, retail, logistics, consumer products, hi-tech, electronics, industrial engineering, public and utilities.
-
-Fields of expertise: Artificial Intelligence (AI), Software Engineering, Digital Transformation, Data & Analytics, Cloud, Testing & QA, Cybersecurity, IT Infrastructure, DevOps, Service Desk & User Support, Industrial Engineering, Embedded Systems, IoT, Enterprise Platforms (Microsoft 365, Dynamics 365, SAP, Salesforce, ServiceNow, Atlassian, Adobe, Google Cloud, Tricentis, Workday), E-commerce & Digital Experience Platforms, Business Services (BPO), Technology Consulting, Agile, Business Process Automation, and Training Services.",https://pl.linkedin.com/jobs/view/senior-control-manager-ai-governance-at-sii-poland-4503596513,2027-03-26,"12 800,00 zł
- -
- 26 600,00 zł"
