@@ -227,3 +227,56 @@ https://regulations.tensquaregames.com/wp-content/uploads/2025/07/016_TSG_LI_ENG
 Phone: 0000704863",https://pl.linkedin.com/jobs/view/head-of-product-at-ten-square-games-4497648679,2027-03-29,"39 000,00 zł
  -
  45 000,00 zł"
+Ad Operations Manager,Full-time,,3 - 5 Years,Polska,Administration & Operations,2026-12-28,2027-03-29,"This is a remote position. We are looking for an Ad Operations Manager for our client, an Israeli technology company that builds an AI-powered audio platform for digital publishers. About the company More than 3, 000 publishers use the company’s embedded player to give readers the option to listen to articles directly on their websites. The platform automatically converts written stories into audio. Publishers can choose the voice and language, customize the player to match their brand, and feature playlists of audio summaries on their homepages. The platform also helps editorial teams turn articles into podcasts and distribute them across the web, audio platforms, and social media. Publishers can earn revenue from sponsored introductions and audio ads, while advertisers can reach listeners directly through the player. The company currently serves display ads through Google Ad Manager and audio ads through its own ad server. Its next step is to introduce Prebid header bidding across its publisher network and grow revenue from display and video advertising. About the role You’ll lead the Prebid rollout, from the first pilot with existing publishers and demand partners to deployment across the network. You’ll configure the auctions yourself, test how changes affect revenue and page speed, and decide which demand partners to bring on board. Your first 90 days.
+• Audit the display and video setup, including Google Ad Manager (GAM), demand partners, ads. txt, and sellers. json. Deliver a prioritized plan for growing revenue.
+• Launch a Prebid pilot with existing publishers and demand partners. Configure the wrapper, adapters, price floors, timeouts, and GAM line items.
+• Onboard new display and video demand partners where they can increase revenue.
+• Identify and launch the video monetization opportunities likely to deliver results fastest.
+• Run A/B tests on price floors, partner mix, and timeouts, and measure the revenue lift.
+• Set up dashboards and alerts for display and video revenue. Responsibilities
+• Build, scale, and optimize Prebid header bidding across the publisher network.
+• Grow display and video revenue across all publisher sites.
+• Analyze large performance datasets daily. Use CPM, RPM, fill rate, win rate, and bidstream trends to investigate revenue changes and measure the impact of improvements.
+• Manage relationships with supply-side platforms (SSPs) and demand partners.
+• Maintain accurate ads. txt and sellers. json records and monitor the integrity of the ad supply chain.
+• Troubleshoot ad delivery on publisher pages by inspecting bid requests and ad calls in the Dev Tools Network tab.
+• Provide technical and business support to partners and internal teams.
+• Track changes in Prebid, Open RTB, privacy, and identity standards that affect demand. Requirements
+• 4+ years of hands-on experience in programmatic operations, yield optimization, monetization, or technical ad operations. You’ve independently managed live display and video advertising for a publisher, ad network, or SSP.
+• You’ve built a Prebid. js setup yourself, including adapters, price granularity, floors, user ID modules, analytics, and GAM line items.
+• A track record of growing both display and video revenue, with specific figures you can walk us through.
+• Hands-on experience with Google Ad Manager, Google Ad Sense, and Amazon TAM/UAM.
+• Strong practical knowledge of video ad operations, including VAST/VPAID, OMID/SIMID, instream and outstream formats, and Prebid video.
+• Ability to read Open RTB bid requests and debug ad delivery in browser Dev Tools.
+• Working knowledge of TCF 2. 2, GPP, US state privacy laws, and how consent management platforms pass consent signals to Prebid and GAM.
+• Familiarity with invalid traffic (IVT) detection tools such as IAS, Double Verify, HUMAN, or Pixalate.
+• Understanding of how ad configurations affect Core Web Vitals (LCP, CLS, INP) and how to keep Prebid fast and lightweight.
+• Upper-intermediate SQL skills and advanced Excel or Google Sheets skills.
+• Upper-intermediate English or higher. Nice to have
+• Existing relationships with display and video SSPs you can bring on board quickly.
+• Experience with Prebid Server and deciding which partners should bid client-side or server-side to balance revenue and page performance.
+• Experience with the Google Ad Manager API.
+• Experience in audio ad operations, including audio VAST, Ads Wizz, Triton, or podcast monetization.
+• Experience building dashboards in Looker Studio, Kibana, or Tableau.
+• Experience using AI tools or scripts to automate routine work. You’ll do well here if
+• You’re comfortable building a new ad setup from scratch and deciding how it should work.
+• You investigate problems independently and follow through with a fix.
+• You can manage multiple partners and deadlines while keeping track of the details.",https://www.olivesystems.co.il/career,https://il.linkedin.com/company/olive-systems,Olive,https://media.licdn.com/dms/image/v2/D4E0BAQFOBMmqhsz4YQ/company-logo_200_200/B4EZ7.SwrjKAAE-/0/1782382791656/olive_systems_logo?e=2147483647&v=beta&t=-bdspE25rUeMSpiZtMPsEu0m8B5S2uXMCf6w9jQftoY,,,,https://www.olivesystems.co.il/,,"Olive is an AI-native engineering partner that enables businesses to build, implement, and scale software, AI, and data solutions. We work on projects where companies need to move from an idea, prototype, or fragmented setup to a production-ready solution, and support their teams with dedicated technology professionals.
+
+Our core services include:
+
+🔹 IT Staff Augmentation
+Forward Deployed Engineers, AI-Native Engineers, software and data engineers, and other technology professionals — from individual specialists to focused teams. 
+
+🔹 AI Implementation
+Production-ready AI systems — from custom solutions to AI embedded into existing workflows and technology stacks. 
+
+🔹 AI-Native Software Development
+Software development with AI embedded throughout the engineering lifecycle. 
+
+🔹 Data as a Service
+Data collection and processing for datasets, pipelines, analytics and AI systems.
+
+Our delivery model is flexible. For staff augmentation, we provide individual specialists and focused teams. For engineering delivery, we take ownership of defined scopes of work — from specific features, integrations, and modernization to custom software, AI, and data solutions.",https://pl.linkedin.com/jobs/view/ad-operations-manager-at-olive-4505577797,2027-03-29,"14 100,00 zł
+ -
+ 35 800,00 zł"
